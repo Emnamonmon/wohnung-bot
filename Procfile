@@ -1,0 +1,1 @@
+worker: python wohnung_bot_advanced.py
